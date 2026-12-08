@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="th" data-lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hamster Buddy: a desk buddy for Claude</title>
+<meta name="description" content="Hamster Buddy: a hacker-hamster desk buddy for Claude with a 2.8&quot; touch screen. Approve tool calls, watch usage, Thai + English.">
+<meta property="og:title" content="Hamster Buddy">
+<meta property="og:description" content="A hacker-hamster desk buddy for Claude with a 2.8&quot; touch screen.">
+<meta property="og:image" content="https://sowhat0846443335-star.github.io/hamster-buddy/img/og.png">
+<meta name="theme-color" content="#060f24">
+<link rel="stylesheet" href="style.css">
+<script src="lang.js"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><span class="dot"></span>HAMSTER BUDDY</a>
+    <nav class="nav">
+      <a class="hide-sm" href="#features"><span lang="th">ฟีเจอร์</span><span lang="en">Features</span></a>
+      <a class="hide-sm" href="#hardware"><span lang="th">ฮาร์ดแวร์</span><span lang="en">Hardware</span></a>
+      <a href="manual.html"><span lang="th">คู่มือ</span><span lang="en">Manual</span></a>
+      <a class="hide-sm" href="#buy"><span lang="th">สั่งซื้อ</span><span lang="en">Order</span></a>
+      <button class="lang-btn" id="lang-btn" type="button">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Claude Desk Buddy</div>
+      <h1 lang="th">หนูแฮมสเตอร์แฮกเกอร์<br><span class="hl">คู่หู Claude</span> บนโต๊ะคุณ</h1>
+      <h1 lang="en">A hacker hamster<br><span class="hl">for Claude</span>, on your desk</h1>
+      <p class="lead" lang="th">Hamster Buddy คือเพื่อนตั้งโต๊ะจอสัมผัส 2.8"ที่คุยกับ Claude ผ่าน Bluetooth: บอกว่า Claude กำลังทำอะไร กดอนุญาตหรือปฏิเสธคำขอใช้เครื่องมือได้จากจอ และดูโควตาการใช้งานเป็นหลอดสีชัดเจน</p>
+      <p class="lead" lang="en">Hamster Buddy is a desk companion with a 2.8" touch screen that talks to Claude over Bluetooth. It shows what Claude is doing, lets you allow or deny tool requests from the screen, and shows your usage limits as clear coloured bars.</p>
+      <div class="cta">
+        <a class="btn primary" href="#buy">
+          <span lang="th">🛒 สั่งซื้อ</span><span lang="en">🛒 Order</span>
+        </a>
+        <a class="btn" href="manual.html"><span lang="th">📖 อ่านคู่มือ</span><span lang="en">📖 Read the manual</span></a>
+      </div>
+      <p class="note" lang="th">พร้อมใช้งาน ติดตั้งเฟิร์มแวร์มาให้แล้ว · จอสัมผัส 2.8"</p>
+      <p class="note" lang="en">Ready to use, firmware pre-installed · 2.8" touch screen</p>
+    </div>
+    <img class="hero-img" src="img/hero.jpg" alt="Hacker hamster with a hood and a cyan visor, typing on a laptop" width="560" height="560">
+  </div>
+</section>
+
+<section id="features" class="alt">
+  <div class="wrap">
+    <h2><small lang="th">ทำอะไรได้บ้าง</small><small lang="en">What it does</small>
+      <span lang="th">เห็นว่า Claude ทำอะไร โดยไม่ต้องสลับหน้าต่าง</span>
+      <span lang="en">See what Claude is doing without switching windows</span></h2>
+    <div class="shots">
+      <figure class="shot">
+        <img src="img/screen-home.png" alt="Home screen: the hamster is coding" width="640" height="480" loading="lazy">
+        <figcaption lang="th"><b>หน้าหลัก:</b> หนูแสดงท่าตามงานของ Claude: คิด เขียนโค้ด อ่านไฟล์ หรือท่องเว็บ</figcaption>
+        <figcaption lang="en"><b>Home:</b> the hamster acts out Claude's work: thinking, coding, reading or browsing.</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="img/screen-approve.png" alt="Approval screen with ALLOW and DENY buttons" width="640" height="480" loading="lazy">
+        <figcaption lang="th"><b>ขออนุญาต:</b> เมื่อ Claude ขอใช้เครื่องมือ แตะ ALLOW หรือ DENY บนจอได้เลย</figcaption>
+        <figcaption lang="en"><b>Approval:</b> when Claude asks to use a tool, tap ALLOW or DENY right on the screen.</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="img/screen-usage.png" alt="Usage screen with 5-hour and 7-day bars" width="640" height="480" loading="lazy">
+        <figcaption lang="th"><b>USAGE:</b> หลอดโควตา 5 ชั่วโมงและ 7 วันของ Claude Code พร้อมเวลานับถอยหลัง</figcaption>
+        <figcaption lang="en"><b>USAGE:</b> Claude Code's 5-hour and 7-day limits as bars, with a reset countdown.</figcaption>
+      </figure>
+    </div>
+
+    <div class="grid f3" style="margin-top:28px">
+      <div class="card"><div class="ico">🔐</div>
+        <h3 lang="th">จับคู่ Bluetooth แบบเข้ารหัส</h3><h3 lang="en">Encrypted Bluetooth pairing</h3>
+        <p lang="th">ใช้โปรโตคอล Hardware Buddy ของ Claude desktop จับคู่ด้วยรหัส 6 หลักที่ขึ้นบนจอ</p>
+        <p lang="en">Uses Claude desktop's Hardware Buddy protocol. Pair with the 6-digit code shown on screen.</p></div>
+      <div class="card"><div class="ico">✋</div>
+        <h3 lang="th">อนุญาตด้วยปลายนิ้ว</h3><h3 lang="en">Approve at a touch</h3>
+        <p lang="th">แตะจอ หรือกดปุ่มบนบอร์ด เพื่อตอบคำขอใช้เครื่องมือ เครื่องส่งเสียงเตือนเมื่อมีคำขอใหม่</p>
+        <p lang="en">Tap the screen or press the board button to answer tool requests. It beeps when a new one arrives.</p></div>
+      <div class="card"><div class="ico">📊</div>
+        <h3 lang="th">หลอดโควตาสีชัดเจน</h3><h3 lang="en">Clear usage bars</h3>
+        <p lang="th"><span class="pill g">เขียว</span> ต่ำกว่า 50% · <span class="pill a">เหลือง</span> ต่ำกว่า 80% · <span class="pill r">แดง</span> 80% ขึ้นไป</p>
+        <p lang="en"><span class="pill g">green</span> under 50% · <span class="pill a">amber</span> under 80% · <span class="pill r">red</span> 80% and up</p></div>
+      <div class="card"><div class="ico">🇹🇭</div>
+        <h3 lang="th">แสดงภาษาไทยได้</h3><h3 lang="en">Shows Thai text</h3>
+        <p lang="th">ข้อความจาก Claude แสดงภาษาไทยพร้อมสระและวรรณยุกต์ถูกตำแหน่ง ด้วยฟอนต์ Unifont</p>
+        <p lang="en">Messages from Claude render Thai with vowels and tone marks in place, using the Unifont font.</p></div>
+      <div class="card"><div class="ico">🎞️</div>
+        <h3 lang="th">ตัวละคร GIF ของคุณเอง</h3><h3 lang="en">Your own GIF characters</h3>
+        <p lang="th">ส่งแพ็กตัวละคร GIF จากหน้าต่าง Hardware Buddy มาเก็บในหน่วยความจำของเครื่อง</p>
+        <p lang="en">Send a GIF character pack from the Hardware Buddy window; it's stored in the device's flash.</p></div>
+      <div class="card"><div class="ico">🔊</div>
+        <h3 lang="th">เสียงและไฟ LED</h3><h3 lang="en">Sound and LED</h3>
+        <p lang="th">เสียงแจ้งเตือนผ่านลำโพงบนบอร์ด และไฟ RGB เปลี่ยนสีตามอารมณ์</p>
+        <p lang="en">Alert sounds through the on-board speaker, and an RGB light that follows the mood.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="moods">
+  <div class="wrap">
+    <h2><small lang="th">อารมณ์</small><small lang="en">Moods</small>
+      <span lang="th">7 อารมณ์ ตามสถานะของ Claude</span>
+      <span lang="en">Seven moods that follow Claude</span></h2>
+    <p class="sub" lang="th">หลับเมื่อไม่ได้เชื่อมต่อ ตื่นเมื่อ Claude ทำงาน ตกใจเมื่อมีคำขอ ฉลองเลเวลอัปทุก 50,000 โทเค็น เวียนหัวเมื่อโดนจิ้มรัวๆ และมีหัวใจเมื่อคุณอนุญาตเร็ว</p>
+    <p class="sub" lang="en">Asleep when disconnected, busy while Claude works, alert when there's a request, levelling up every 50,000 tokens, dizzy when you poke it too much, and hearts when you approve quickly.</p>
+    <div class="moods"><img src="img/moods.png" alt="The hamster idle, thinking, coding, reading, asking for attention, asleep and sending hearts" loading="lazy"></div>
+
+    <table style="margin-top:28px">
+      <thead><tr>
+        <th lang="th">อารมณ์</th><th lang="en">Mood</th>
+        <th lang="th">เกิดขึ้นเมื่อ</th><th lang="en">When</th>
+      </tr></thead>
+      <tbody>
+        <tr><td>Idle</td><td lang="th">เชื่อมต่อแล้ว ไม่มีงาน</td><td lang="en">Connected, nothing running</td></tr>
+        <tr><td>Sleep</td><td lang="th">ไม่ได้เชื่อมต่อกับ Claude</td><td lang="en">Not connected to Claude</td></tr>
+        <tr><td>Busy</td><td lang="th">Claude กำลังทำงาน: คิด, เขียนโค้ด, อ่าน, ท่องเว็บ</td><td lang="en">Claude is working: thinking, coding, reading, browsing</td></tr>
+        <tr><td>Attention</td><td lang="th">มีคำขออนุญาตรอคำตอบ</td><td lang="en">A permission request is waiting</td></tr>
+        <tr><td>Celebrate</td><td lang="th">ใช้ครบทุก 50,000 โทเค็น (เลเวลอัป)</td><td lang="en">Every 50,000 tokens (level up)</td></tr>
+        <tr><td>Dizzy</td><td lang="th">จิ้มหนู 5 ครั้งภายใน 2 วินาที</td><td lang="en">You poked the hamster 5 times within 2 s</td></tr>
+        <tr><td>Heart</td><td lang="th">กดอนุญาตภายใน 5 วินาที</td><td lang="en">You approved within 5 seconds</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap grid f2" style="align-items:center">
+    <div>
+      <h2><small>Unicode</small>
+        <span lang="th">ภาษาไทยบนจอเล็ก</span><span lang="en">Thai on a tiny screen</span></h2>
+      <p lang="th">เฟิร์มแวร์มีฟอนต์ไทยในตัว วางสระบน สระล่าง และวรรณยุกต์ซ้อนบนพยัญชนะอย่างถูกต้อง ข้อความยาวจะตัดบรรทัดและเลื่อนดูได้</p>
+      <p lang="en">The firmware has a built-in Thai font. Upper and lower vowels and tone marks stack on their consonant, and long messages wrap and scroll.</p>
+    </div>
+    <img src="img/thai.png" alt="Thai text rendered on the device" style="border-radius:12px;border:1px solid var(--line);image-rendering:pixelated" loading="lazy">
+  </div>
+</section>
+
+<section id="hardware">
+  <div class="wrap">
+    <h2><small lang="th">ฮาร์ดแวร์</small><small lang="en">Hardware</small>
+      <span lang="th">สเปกเครื่อง</span><span lang="en">Specs</span></h2>
+    <table>
+      <tbody>
+        <tr><th lang="th">จอ</th><th lang="en">Display</th><td>2.8" 320×240, <span lang="th">จอสัมผัส</span><span lang="en">touch screen</span></td></tr>
+        <tr><th lang="th">เสียง</th><th lang="en">Audio</th><td><span lang="th">ลำโพงในตัว</span><span lang="en">Built-in speaker</span></td></tr>
+        <tr><th>LED</th><td>RGB</td></tr>
+        <tr><th lang="th">ปุ่ม</th><th lang="en">Button</th><td lang="th">ปุ่มเสริม + ปุ่ม BOOT + จอสัมผัส</td><td lang="en">Extra button + BOOT button + touch screen</td></tr>
+        <tr><th lang="th">การเชื่อมต่อ</th><th lang="en">Link</th><td>Bluetooth LE · USB-C</td></tr>
+        <tr><th lang="th">ใช้กับ</th><th lang="en">Works with</th><td lang="th">Claude desktop (Hardware Buddy) · Claude Code สำหรับหน้า USAGE</td><td lang="en">Claude desktop (Hardware Buddy) · Claude Code for the USAGE screen</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2><span lang="th">เริ่มใช้ใน 3 ขั้น</span><span lang="en">Get going in 3 steps</span></h2>
+    <div class="steps">
+      <div class="card">
+        <h3 lang="th">เสียบไฟ</h3><h3 lang="en">Plug it in</h3>
+        <p lang="th">เสียบสาย USB-C เครื่องติดตั้งเฟิร์มแวร์มาพร้อมใช้งานแล้ว</p>
+        <p lang="en">Connect USB-C power. The firmware comes pre-installed.</p></div>
+      <div class="card">
+        <h3 lang="th">จับคู่กับ Claude</h3><h3 lang="en">Pair with Claude</h3>
+        <p lang="th">ใน Claude desktop เปิด Hardware Buddy เลือกเครื่อง แล้วใส่รหัสบนจอ</p>
+        <p lang="en">In Claude desktop, open Hardware Buddy, pick the device and enter the code on screen.</p></div>
+      <div class="card">
+        <h3 lang="th">ทำงานตามปกติ</h3><h3 lang="en">Work as usual</h3>
+        <p lang="th">หนูจะตามงานของ Claude และเรียกคุณเมื่อต้องการคำอนุญาต</p>
+        <p lang="en">The hamster follows Claude's work and calls you when it needs approval.</p></div>
+    </div>
+    <div class="cta" style="justify-content:center;margin-top:32px">
+      <a class="btn" href="manual.html"><span lang="th">อ่านคู่มือฉบับเต็ม →</span><span lang="en">Read the full manual →</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="buy">
+  <div class="wrap" style="text-align:center">
+    <h2><small lang="th">สั่งซื้อ</small><small lang="en">Order</small>
+      <span lang="th">พาหนูแฮมสเตอร์กลับบ้าน</span><span lang="en">Take the hamster home</span></h2>
+    <p class="sub" style="margin:0 auto 20px" lang="th">ในกล่อง: เครื่อง Hamster Buddy พร้อมเฟิร์มแวร์ และสาย USB-C · โปรแกรมเสริมสำหรับหน้า USAGE ให้ดาวน์โหลดหลังสั่งซื้อ</p>
+    <p class="sub" style="margin:0 auto 20px" lang="en">In the box: a Hamster Buddy with firmware installed and a USB-C cable. The helper program for the USAGE screen is provided after purchase.</p>
+    <div class="card" style="display:inline-block;padding:18px 28px">
+      <p lang="th" style="color:var(--text)"><b>เปิดรับสั่งซื้อเร็วๆ นี้</b></p>
+      <p lang="en" style="color:var(--text)"><b>Ordering opens soon</b></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p lang="th">Hamster Buddy ไม่ใช่ผลิตภัณฑ์ของ Anthropic และไม่มีส่วนเกี่ยวข้องกับ Anthropic · Claude เป็นเครื่องหมายการค้าของ Anthropic</p>
+    <p lang="en">Hamster Buddy is not an Anthropic product and is not affiliated with Anthropic. Claude is a trademark of Anthropic.</p>
+    <p lang="th">มีซอฟต์แวร์จาก <a href="https://github.com/anthropics/claude-desktop-buddy">claude-desktop-buddy</a> (MIT) · ฟอนต์ไทยจาก GNU Unifont · <a href="manual.html#licenses">สัญญาอนุญาต</a></p>
+    <p lang="en">Includes software from <a href="https://github.com/anthropics/claude-desktop-buddy">claude-desktop-buddy</a> (MIT) · Thai font from GNU Unifont · <a href="manual.html#licenses">Licenses</a></p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="th" data-lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hamster Buddy: user manual</title>
+<meta name="description" content="Hamster Buddy user manual: install, pair with Claude desktop, controls, usage dashboard, troubleshooting.">
+<meta property="og:title" content="Hamster Buddy: user manual">
+<meta property="og:image" content="https://sowhat0846443335-star.github.io/hamster-buddy/img/og.png">
+<meta name="theme-color" content="#060f24">
+<link rel="stylesheet" href="style.css">
+<script src="lang.js"></script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><span class="dot"></span>HAMSTER BUDDY</a>
+    <nav class="nav">
+      <a href="./"><span lang="th">หน้าสินค้า</span><span lang="en">Product</span></a>
+      <a href="manual.html" aria-current="page"><span lang="th">คู่มือ</span><span lang="en">Manual</span></a>
+      <button class="lang-btn" id="lang-btn" type="button">EN</button>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap doc">
+<nav class="toc" aria-label="Contents">
+  <ol>
+    <li><a href="#need"><span lang="th">สิ่งที่ต้องมี</span><span lang="en">What you need</span></a></li>
+    <li><a href="#install"><span lang="th">เริ่มใช้งาน</span><span lang="en">Getting started</span></a></li>
+    <li><a href="#pair"><span lang="th">จับคู่กับ Claude</span><span lang="en">Pair with Claude</span></a></li>
+    <li><a href="#controls"><span lang="th">ปุ่มและการสัมผัส</span><span lang="en">Buttons and touch</span></a></li>
+    <li><a href="#screens"><span lang="th">หน้าจอต่างๆ</span><span lang="en">Screens</span></a></li>
+    <li><a href="#approve"><span lang="th">อนุญาต / ปฏิเสธ</span><span lang="en">Allow / deny</span></a></li>
+    <li><a href="#moods"><span lang="th">อารมณ์และท่าทาง</span><span lang="en">Moods and activities</span></a></li>
+    <li><a href="#usage"><span lang="th">ตั้งค่าหน้า USAGE</span><span lang="en">Set up USAGE</span></a></li>
+    <li><a href="#gif"><span lang="th">ตัวละคร GIF</span><span lang="en">GIF characters</span></a></li>
+    <li><a href="#menu"><span lang="th">เมนูตั้งค่า</span><span lang="en">Settings menu</span></a></li>
+    <li><a href="#trouble"><span lang="th">แก้ปัญหา</span><span lang="en">Troubleshooting</span></a></li>
+    <li><a href="#specs"><span lang="th">สเปก</span><span lang="en">Specs</span></a></li>
+    <li><a href="#licenses"><span lang="th">สัญญาอนุญาต</span><span lang="en">Licenses</span></a></li>
+  </ol>
+</nav>
+
+<article>
+<h1 style="font-size:2.2rem;margin-top:0"><span lang="th">คู่มือการใช้งาน</span><span lang="en">User manual</span></h1>
+<p class="sub" lang="th">สำหรับ Hamster Buddy v1.0</p>
+<p class="sub" lang="en">For Hamster Buddy v1.0.</p>
+
+<!-- 1 -->
+<h2 id="need"><span lang="th">1. สิ่งที่ต้องมี</span><span lang="en">1. What you need</span></h2>
+<ul lang="th">
+  <li>เครื่อง <b>Hamster Buddy</b> และสาย USB-C (มาในกล่อง)</li>
+  <li><b>Claude desktop</b> บน Mac หรือ Windows ที่เปิด Developer mode ได้ (สำหรับเมนู Hardware Buddy)</li>
+  <li>ไม่บังคับ: <b>Claude Code</b> พร้อมแพ็กเกจสมาชิก และ Python 3 สำหรับหน้า USAGE</li>
+</ul>
+<ul lang="en">
+  <li>A <b>Hamster Buddy</b> and a USB-C cable (in the box).</li>
+  <li><b>Claude desktop</b> on Mac or Windows with Developer mode available (for the Hardware Buddy menu).</li>
+  <li>Optional: <b>Claude Code</b> on a subscription plan, and Python 3, for the USAGE screen.</li>
+</ul>
+
+<!-- 2 -->
+<h2 id="install"><span lang="th">2. เริ่มใช้งาน</span><span lang="en">2. Getting started</span></h2>
+<ol lang="th">
+  <li>เสียบสาย USB-C เข้ากับคอมพิวเตอร์หรืออะแดปเตอร์ชาร์จ เครื่องจะเปิดเองและเข้าแอป Hamster Buddy</li>
+  <li>หนูจะอยู่ในโหมด Sleep จนกว่าจะจับคู่กับ Claude (ดูข้อ 3)</li>
+</ol>
+<ol lang="en">
+  <li>Plug the USB-C cable into a computer or a USB charger. The device turns on and starts Hamster Buddy.</li>
+  <li>The hamster sleeps until you pair it with Claude (see section 3).</li>
+</ol>
+<div class="callout info" lang="th">เฟิร์มแวร์ติดตั้งมาให้แล้ว เมื่อมีรุ่นใหม่ ผู้ขายจะแจ้งวิธีอัปเดตให้</div>
+<div class="callout info" lang="en">The firmware is pre-installed. When there's a new version, the seller will tell you how to update.</div>
+
+<!-- 3 -->
+<h2 id="pair"><span lang="th">3. จับคู่กับ Claude</span><span lang="en">3. Pair with Claude</span></h2>
+<ol lang="th">
+  <li>เปิด Claude desktop ไปที่เมนู <b>Help → Troubleshooting → Enable Developer Mode</b></li>
+  <li>เปิดเมนู <b>Developer → Open Hardware Buddy</b></li>
+  <li>เลือกอุปกรณ์ชื่อ <code>Claude-XXXX</code> (XXXX คือเลขท้าย 4 หลักของ MAC Bluetooth ที่ขึ้นบนจอ)</li>
+  <li>ระบบจะขอรหัส ให้พิมพ์รหัส 6 หลักที่แสดงบนจอของบอร์ด</li>
+  <li>เมื่อเชื่อมต่อสำเร็จ หนูจะตื่นจากโหมด Sleep และหน้าต่าง Hardware Buddy จะขึ้นว่า Connected</li>
+</ol>
+<ol lang="en">
+  <li>In Claude desktop, go to <b>Help → Troubleshooting → Enable Developer Mode</b>.</li>
+  <li>Open <b>Developer → Open Hardware Buddy</b>.</li>
+  <li>Pick the device named <code>Claude-XXXX</code> (XXXX is the last 4 hex digits of the Bluetooth MAC, shown on screen).</li>
+  <li>When asked for a passkey, type the 6-digit code shown on the board's screen.</li>
+  <li>Once connected, the hamster wakes up and the Hardware Buddy window says Connected.</li>
+</ol>
+<p lang="th">ถ้าต้องการจับคู่ใหม่ ใช้เมนู <b>Unpair Bluetooth</b> บนบอร์ด (ดู<a href="#menu">ข้อ 10</a>) แล้วลบอุปกรณ์ในการตั้งค่า Bluetooth ของคอมพิวเตอร์ด้วย</p>
+<p lang="en">To pair again, use <b>Unpair Bluetooth</b> in the board's menu (see <a href="#menu">section 10</a>) and also remove the device from your computer's Bluetooth settings.</p>
+
+<!-- 4 -->
+<h2 id="controls"><span lang="th">4. ปุ่มและการสัมผัส</span><span lang="en">4. Buttons and touch</span></h2>
+<table>
+  <thead><tr>
+    <th lang="th">ปุ่ม</th><th lang="en">Input</th>
+    <th lang="th">ปกติ</th><th lang="en">Normal</th>
+    <th lang="th">หน้าขออนุญาต</th><th lang="en">Approval card</th>
+    <th lang="th">ในเมนู</th><th lang="en">In the menu</th>
+  </tr></thead>
+  <tbody>
+    <tr><td lang="th"><kbd>ปุ่มเสริม</kbd> กดสั้น</td><td lang="en"><kbd>Extra</kbd> short</td>
+      <td lang="th">ไปหน้าถัดไป</td><td lang="en">Next screen</td>
+      <td>ALLOW</td>
+      <td lang="th">เลือก</td><td lang="en">Select</td></tr>
+    <tr><td lang="th"><kbd>ปุ่มเสริม</kbd> กดค้าง</td><td lang="en"><kbd>Extra</kbd> hold</td>
+      <td lang="th">เปิดเมนู</td><td lang="en">Open the menu</td>
+      <td>–</td>
+      <td lang="th">ปิดเมนู</td><td lang="en">Close the menu</td></tr>
+    <tr><td><kbd>BOOT</kbd></td>
+      <td lang="th">ดูเพิ่ม / เลื่อนข้อความ</td><td lang="en">More / scroll</td>
+      <td>DENY</td>
+      <td lang="th">รายการถัดไป</td><td lang="en">Next item</td></tr>
+    <tr><td lang="th">แตะจอ</td><td lang="en">Touch</td>
+      <td lang="th">จิ้มหนู</td><td lang="en">Poke the hamster</td>
+      <td lang="th">ปุ่ม ALLOW / DENY</td><td lang="en">ALLOW / DENY buttons</td>
+      <td lang="th">แตะรายการ</td><td lang="en">Tap an item</td></tr>
+  </tbody>
+</table>
+
+<!-- 5 -->
+<h2 id="screens"><span lang="th">5. หน้าจอต่างๆ</span><span lang="en">5. Screens</span></h2>
+<p lang="th">กดปุ่มเสริมสั้นๆ เพื่อวนไปตามลำดับ: <b>Home → Usage → Recent → Stats</b></p>
+<p lang="en">Short-press the extra button to cycle: <b>Home → Usage → Recent → Stats</b>.</p>
+<table>
+  <tbody>
+    <tr><th>Home</th><td lang="th">หนูแฮมสเตอร์ อารมณ์ปัจจุบัน และข้อความล่าสุดจาก Claude</td><td lang="en">The hamster, its current mood and Claude's latest message</td></tr>
+    <tr><th>Usage</th><td lang="th">โควตา 5 ชั่วโมงและ 7 วันของ Claude Code (ต้องตั้งค่าตาม<a href="#usage">ข้อ 8</a>)</td><td lang="en">Claude Code's 5-hour and 7-day limits (needs the setup in <a href="#usage">section 8</a>)</td></tr>
+    <tr><th>Recent</th><td lang="th">ข้อความและกิจกรรมล่าสุดของ Claude เลื่อนดูด้วยปุ่ม BOOT</td><td lang="en">Claude's recent messages and activity; scroll with BOOT</td></tr>
+    <tr><th>Stats</th><td lang="th">สถิติ: จำนวนโทเค็น เลเวล จำนวนคำขอที่อนุญาต/ปฏิเสธ</td><td lang="en">Stats: tokens, level, approvals and denials</td></tr>
+  </tbody>
+</table>
+<div class="shots">
+  <figure class="shot"><img src="img/screen-home.png" alt="Home screen" loading="lazy"><figcaption>Home</figcaption></figure>
+  <figure class="shot"><img src="img/screen-usage.png" alt="Usage screen" loading="lazy"><figcaption>Usage</figcaption></figure>
+  <figure class="shot"><img src="img/screen-approve.png" alt="Approval card" loading="lazy"><figcaption lang="th">หน้าขออนุญาต</figcaption><figcaption lang="en">Approval card</figcaption></figure>
+</div>
+
+<!-- 6 -->
+<h2 id="approve"><span lang="th">6. อนุญาต / ปฏิเสธ</span><span lang="en">6. Allow / deny</span></h2>
+<p lang="th">เมื่อ Claude ขอใช้เครื่องมือ (เช่น รันคำสั่ง หรือแก้ไฟล์) บอร์ดจะส่งเสียงเตือน ไฟ LED กะพริบ หนูเปลี่ยนเป็นอารมณ์ Attention และหน้าขออนุญาตจะแสดงชื่อเครื่องมือและรายละเอียด</p>
+<p lang="en">When Claude asks to use a tool (for example to run a command or edit a file), the board beeps, the LED blinks, the hamster switches to Attention, and the approval card shows the tool and its details.</p>
+<ul lang="th">
+  <li><b>ALLOW</b>: แตะปุ่มเขียวบนจอ หรือกดปุ่มเสริม อนุญาตครั้งนี้ครั้งเดียว</li>
+  <li><b>DENY</b>: แตะปุ่มแดงบนจอ หรือกดปุ่ม BOOT</li>
+  <li>ถ้าอนุญาตภายใน 5 วินาที หนูจะส่งหัวใจให้</li>
+  <li>ยังตอบจากหน้าจอคอมพิวเตอร์ได้ตามปกติ ตอบที่ไหนก่อนก็ใช้คำตอบนั้น</li>
+</ul>
+<ul lang="en">
+  <li><b>ALLOW</b>: tap the green button or press the extra button. Allows this one request.</li>
+  <li><b>DENY</b>: tap the red button or press BOOT.</li>
+  <li>Approve within 5 seconds and the hamster sends you hearts.</li>
+  <li>You can still answer on the computer; whichever answer comes first is used.</li>
+</ul>
+
+<!-- 7 -->
+<h2 id="moods"><span lang="th">7. อารมณ์และท่าทาง</span><span lang="en">7. Moods and activities</span></h2>
+<img src="img/moods.png" alt="The hamster idle, thinking, coding, reading, asking for attention, asleep and sending hearts" style="border-radius:12px;border:1px solid var(--line);image-rendering:pixelated;margin:8px 0 16px" loading="lazy">
+<table>
+  <thead><tr><th lang="th">อารมณ์</th><th lang="en">Mood</th><th lang="th">เมื่อไร</th><th lang="en">When</th><th lang="th">สิ่งที่เห็น</th><th lang="en">What you see</th></tr></thead>
+  <tbody>
+    <tr><td>Sleep</td><td lang="th">ไม่ได้เชื่อมต่อ</td><td lang="en">Not connected</td><td lang="th">Zzz, ไฟดับ</td><td lang="en">Zzz, LED off</td></tr>
+    <tr><td>Idle</td><td lang="th">เชื่อมต่อ ไม่มีงาน</td><td lang="en">Connected, idle</td><td lang="th">วิเซอร์กะพริบ</td><td lang="en">Blinking visor</td></tr>
+    <tr><td>Busy</td><td lang="th">Claude กำลังทำงาน</td><td lang="en">Claude is working</td><td lang="th">เหงื่อตก + ท่าตามงาน (ด้านล่าง)</td><td lang="en">Sweat drops + activity (below)</td></tr>
+    <tr><td>Attention</td><td lang="th">มีคำขอรอคำตอบ</td><td lang="en">A request is waiting</td><td lang="th">ป้าย "!", ไฟกะพริบ</td><td lang="en">"!" bubble, blinking LED</td></tr>
+    <tr><td>Celebrate</td><td lang="th">ทุก 50,000 โทเค็น</td><td lang="en">Every 50,000 tokens</td><td lang="th">กระดาษสี, LEVEL UP!</td><td lang="en">Confetti, LEVEL UP!</td></tr>
+    <tr><td>Dizzy</td><td lang="th">จิ้มหนู 5 ครั้งใน 2 วินาที</td><td lang="en">5 pokes in 2 s</td><td lang="th">ดาววนรอบหัว</td><td lang="en">Orbiting stars</td></tr>
+    <tr><td>Heart</td><td lang="th">อนุญาตภายใน 5 วินาที</td><td lang="en">Approved within 5 s</td><td lang="th">หัวใจลอย</td><td lang="en">Floating hearts</td></tr>
+  </tbody>
+</table>
+<h3><span lang="th">ท่าทางระหว่าง Busy</span><span lang="en">Activities while Busy</span></h3>
+<p lang="th">เครื่องมือล่าสุดที่ Claude ใช้จะกำหนดท่าของหนู ถ้าไม่มีข่าวใหม่ 30 วินาทีจะกลับไปท่าคิด</p>
+<p lang="en">The last tool Claude used picks the pose. After 30 seconds with no news it goes back to thinking.</p>
+<table>
+  <tbody>
+    <tr><th>CODING</th><td>Bash, Edit, Write…</td><td lang="th">วิเซอร์ <code>&gt; &lt;</code>, โลโก้แล็ปท็อปเรืองแสง, 0/1 และ &lt;/&gt; ลอยขึ้น</td><td lang="en"><code>&gt; &lt;</code> visor, glowing laptop logo, 0/1 and &lt;/&gt; floating up</td></tr>
+    <tr><th>READING</th><td>Read, Grep, Glob…</td><td lang="th">ถือหนังสือ บรรทัดที่อ่านเรืองแสง พลิกหน้า</td><td lang="en">Holds a book, the current line glows, pages turn</td></tr>
+    <tr><th>WEB SURF</th><td>WebSearch, WebFetch…</td><td lang="th">ถือลูกโลกหมุน ส่งคลื่นสัญญาณ</td><td lang="en">Holds a spinning globe sending signal waves</td></tr>
+    <tr><th>THINKING</th><td lang="th">อื่นๆ</td><td lang="en">Anything else</td><td lang="th">เท้าคาง มี "?" เด้ง</td><td lang="en">Chin on paw, bobbing "?"</td></tr>
+  </tbody>
+</table>
+
+<!-- 8 -->
+<h2 id="usage"><span lang="th">8. ตั้งค่าหน้า USAGE</span><span lang="en">8. Set up USAGE</span></h2>
+<p lang="th">ตัวเลขโควตามาจาก status line ของ Claude Code (เฉพาะแพ็กเกจสมาชิก) ผ่านโปรแกรมเสริม <code>usage_bridge.py</code> ที่ได้รับหลังสั่งซื้อ ใช้ได้เมื่อเครื่องเสียบ USB กับคอมพิวเตอร์ที่รัน Claude Code</p>
+<p lang="en">The numbers come from Claude Code's status line (subscription plans only) through the <code>usage_bridge.py</code> helper you receive after purchase. It works while the device is plugged into the computer running Claude Code over USB.</p>
+<ol lang="th">
+  <li>ติดตั้ง pyserial: <code>python3 -m pip install pyserial</code></li>
+  <li>เพิ่ม status line ใน <code>~/.claude/settings.json</code> (ถ้ามี status line เดิมอยู่แล้ว ใส่ต่อท้ายหลัง <code>--</code> มันจะยังทำงานเหมือนเดิม)</li>
+  <li>เปิดตัวส่งข้อมูลค้างไว้ มันจะส่งตัวเลขให้เครื่องทุก 20 วินาที</li>
+</ol>
+<ol lang="en">
+  <li>Install pyserial: <code>python3 -m pip install pyserial</code></li>
+  <li>Add the status line to <code>~/.claude/settings.json</code>. If you already have a status line command, put it after <code>--</code> and it keeps working.</li>
+  <li>Leave the bridge running. It sends the numbers to the device every 20 seconds.</li>
+</ol>
+<pre><code>{
+  "statusLine": {
+    "type": "command",
+    "command": "python3 /path/to/usage_bridge.py statusline -- &lt;old command&gt;"
+  }
+}</code></pre>
+<pre><code>python3 /path/to/usage_bridge.py serve</code></pre>
+<p lang="th">สีหลอด: <span class="pill g">เขียว</span> ต่ำกว่า 50% · <span class="pill a">เหลือง</span> ต่ำกว่า 80% · <span class="pill r">แดง</span> 80% ขึ้นไป ถ้ายังไม่มีข้อมูลจะแสดง <code>--%</code> และถ้าไม่ได้อัปเดตเกิน 10 นาที จะบอกว่าข้อมูลเก่าแค่ไหน</p>
+<p lang="en">Bar colours: <span class="pill g">green</span> under 50% · <span class="pill a">amber</span> under 80% · <span class="pill r">red</span> 80% and up. With no data the cards show <code>--%</code>; after 10 minutes without an update the screen says how old the numbers are.</p>
+
+<!-- 9 -->
+<h2 id="gif"><span lang="th">9. ตัวละคร GIF</span><span lang="en">9. GIF characters</span></h2>
+<p lang="th">เปลี่ยนหนูเป็นตัวละครของคุณเองได้ ด้วยแพ็กรูปแบบเดียวกับ claude-desktop-buddy: โฟลเดอร์ที่มี <code>manifest.json</code> และไฟล์ GIF ของแต่ละอารมณ์ (ไม่เกิน 160×200 พิกเซล)</p>
+<p lang="en">You can swap the hamster for your own character, using the same pack format as claude-desktop-buddy: a folder with <code>manifest.json</code> and one GIF per mood (160×200 pixels max).</p>
+<ol lang="th">
+  <li>ในหน้าต่าง Hardware Buddy ส่งโฟลเดอร์ตัวละครไปที่บอร์ด</li>
+  <li>บนบอร์ด เปิดเมนู → <b>Pet</b> → เลือก GIF</li>
+  <li>ลบได้ด้วยเมนู <b>Delete GIF pet</b></li>
+</ol>
+<ol lang="en">
+  <li>In the Hardware Buddy window, send the character folder to the board.</li>
+  <li>On the board, open the menu → <b>Pet</b> → choose GIF.</li>
+  <li>Remove it with <b>Delete GIF pet</b>.</li>
+</ol>
+
+<!-- 10 -->
+<h2 id="menu"><span lang="th">10. เมนูตั้งค่า</span><span lang="en">10. Settings menu</span></h2>
+<p lang="th">กดปุ่มเสริมค้างเพื่อเปิดเมนู กด BOOT เลื่อน กดปุ่มเสริมสั้นเพื่อเลือก</p>
+<p lang="en">Hold the extra button to open the menu, press BOOT to move, short-press the extra button to select.</p>
+<table>
+  <tbody>
+    <tr><th>Brightness</th><td lang="th">ความสว่างจอ</td><td lang="en">Screen brightness</td></tr>
+    <tr><th>Sound</th><td lang="th">เปิด/ปิดเสียง</td><td lang="en">Sound on/off</td></tr>
+    <tr><th>LED</th><td lang="th">เปิด/ปิดไฟ RGB</td><td lang="en">RGB light on/off</td></tr>
+    <tr><th>Pet</th><td lang="th">หนูแฮมสเตอร์ หรือตัวละคร GIF</td><td lang="en">Hamster or GIF character</td></tr>
+    <tr><th>Demo mode</th><td lang="th">วนแสดงทั้ง 7 อารมณ์ ใช้โชว์โดยไม่ต้องเชื่อมต่อ</td><td lang="en">Cycles all 7 moods; for showing off without a connection</td></tr>
+    <tr><th>Delete GIF pet</th><td lang="th">ลบตัวละคร GIF</td><td lang="en">Remove the GIF character</td></tr>
+    <tr><th>Unpair Bluetooth</th><td lang="th">ลบการจับคู่ทั้งหมด</td><td lang="en">Forget all pairings</td></tr>
+  </tbody>
+</table>
+
+<!-- 11 -->
+<h2 id="trouble"><span lang="th">11. แก้ปัญหา</span><span lang="en">11. Troubleshooting</span></h2>
+
+<h3><span lang="th">Hardware Buddy ขึ้น Connected แต่ "No response"</span><span lang="en">Hardware Buddy says Connected but "No response"</span></h3>
+<ul lang="th">
+  <li>ใช้เมนู <b>Unpair Bluetooth</b> บนเครื่อง ลบอุปกรณ์ในการตั้งค่า Bluetooth ของคอมพิวเตอร์ แล้วจับคู่ใหม่</li>
+  <li>ตรวจว่าใส่รหัส 6 หลักตรงกับที่จอแสดง ระบบต้องจับคู่แบบเข้ารหัสก่อนจึงจะคุยกันได้</li>
+</ul>
+<ul lang="en">
+  <li>Use <b>Unpair Bluetooth</b> on the device, remove it from your computer's Bluetooth settings, and pair again.</li>
+  <li>Check that you typed the 6-digit code shown on screen. The link must be encrypted before data flows.</li>
+</ul>
+
+<h3><span lang="th">หน้า USAGE ขึ้น --%</span><span lang="en">USAGE shows --%</span></h3>
+<ul lang="th">
+  <li>ตรวจว่า <code>usage_bridge.py serve</code> รันอยู่ และเครื่องเสียบ USB</li>
+  <li>ใช้ Claude Code อย่างน้อยหนึ่งครั้งเพื่อให้ status line ทำงาน และตรวจว่ามีไฟล์ <code>~/.claude/hamsterbuddy/usage.json</code></li>
+  <li>ตัวเลขโควตามีเฉพาะแพ็กเกจสมาชิกของ Claude</li>
+</ul>
+<ul lang="en">
+  <li>Check that <code>usage_bridge.py serve</code> is running and the device is on USB.</li>
+  <li>Use Claude Code at least once so the status line runs, and check that <code>~/.claude/hamsterbuddy/usage.json</code> exists.</li>
+  <li>Usage limits are only reported on Claude subscription plans.</li>
+</ul>
+
+<h3><span lang="th">รูปอุปกรณ์ในหน้าต่าง Hardware Buddy ไม่ใช่หนู</span><span lang="en">The Hardware Buddy window doesn't show the hamster</span></h3>
+<p lang="th">รูปในหน้าต่างนั้นกำหนดโดยแอป Claude desktop อุปกรณ์เปลี่ยนเองไม่ได้</p>
+<p lang="en">That picture comes from the Claude desktop app; the device can't change it.</p>
+
+<h3><span lang="th">ปัญหาอื่นๆ</span><span lang="en">Anything else</span></h3>
+<p lang="th">ติดต่อผู้ขายพร้อมรูปหน้าจอของเครื่อง</p>
+<p lang="en">Contact the seller with a photo of the device's screen.</p>
+
+<!-- 12 -->
+<h2 id="specs"><span lang="th">12. สเปก</span><span lang="en">12. Specs</span></h2>
+<table>
+  <tbody>
+    <tr><th lang="th">จอ</th><th lang="en">Display</th><td>2.8" 320×240 <span lang="th">จอสัมผัส</span><span lang="en">touch screen</span></td></tr>
+    <tr><th lang="th">เสียง</th><th lang="en">Audio</th><td lang="th">ลำโพงในตัว</td><td lang="en">Built-in speaker</td></tr>
+    <tr><th>LED</th><td>RGB</td></tr>
+    <tr><th lang="th">ปุ่ม</th><th lang="en">Buttons</th><td>BOOT · RST · <span lang="th">ปุ่มเสริม</span><span lang="en">extra button</span></td></tr>
+    <tr><th lang="th">ไร้สาย</th><th lang="en">Wireless</th><td>Bluetooth LE</td></tr>
+    <tr><th lang="th">ไฟเลี้ยง</th><th lang="en">Power</th><td>USB-C 5 V</td></tr>
+  </tbody>
+</table>
+
+<!-- 13 -->
+<h2 id="licenses"><span lang="th">13. สัญญาอนุญาต</span><span lang="en">13. Licenses</span></h2>
+<p lang="th">เฟิร์มแวร์ Hamster Buddy มีซอฟต์แวร์โอเพนซอร์สต่อไปนี้รวมอยู่ด้วย</p>
+<p lang="en">Hamster Buddy firmware includes the following open-source software.</p>
+<h3>claude-desktop-buddy (MIT)</h3>
+<p><a href="https://github.com/anthropics/claude-desktop-buddy">github.com/anthropics/claude-desktop-buddy</a></p>
+<pre style="white-space:pre-wrap">Copyright 2026 Anthropic, PBC.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the &quot;Software&quot;), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.</pre>
+<h3>GNU Unifont</h3>
+<p lang="th">ฟอนต์ไทยจาก <a href="https://unifoundry.com/unifont/">GNU Unifont</a> ใช้ภายใต้ SIL Open Font License 1.1</p>
+<p lang="en">Thai glyphs from <a href="https://unifoundry.com/unifont/">GNU Unifont</a>, used under the SIL Open Font License 1.1.</p>
+<div class="callout" lang="th">Hamster Buddy ไม่ใช่ผลิตภัณฑ์ของ Anthropic และไม่มีส่วนเกี่ยวข้องกับ Anthropic · Claude เป็นเครื่องหมายการค้าของ Anthropic</div>
+<div class="callout" lang="en">Hamster Buddy is not an Anthropic product and is not affiliated with Anthropic. Claude is a trademark of Anthropic.</div>
+
+</article>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p lang="th">Hamster Buddy · ไม่เกี่ยวข้องกับ Anthropic · Claude เป็นเครื่องหมายการค้าของ Anthropic</p>
+    <p lang="en">Hamster Buddy · not affiliated with Anthropic · Claude is a trademark of Anthropic</p>
+  </div>
+</footer>
+</body>
+</html>
